@@ -1,4 +1,4 @@
-package com.felipedss.playground.ratelimiter;
+package dev.felipedss.playground.ratelimiter;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;

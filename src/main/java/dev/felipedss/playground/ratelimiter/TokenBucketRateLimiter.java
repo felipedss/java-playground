@@ -1,4 +1,4 @@
-package com.felipedss.playground.ratelimiter;
+package dev.felipedss.playground.ratelimiter;
 
 import java.time.Clock;
 import java.time.Duration;

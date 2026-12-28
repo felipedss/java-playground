@@ -22,7 +22,7 @@ if (!limiter.tryAcquire()) {
 
 There is no background thread. Each call checks how much time has passed since the last one and adds the tokens earned in between. This takes O(1) time and memory.
 
-Code: [TokenBucketRateLimiter.java](../src/main/java/com/felipedss/playground/ratelimiter/TokenBucketRateLimiter.java), tests: [TokenBucketRateLimiterTest.java](../src/test/java/com/felipedss/playground/ratelimiter/TokenBucketRateLimiterTest.java).
+Code: [TokenBucketRateLimiter.java](../src/main/java/dev/felipedss/playground/ratelimiter/TokenBucketRateLimiter.java), tests: [TokenBucketRateLimiterTest.java](../src/test/java/dev/felipedss/playground/ratelimiter/TokenBucketRateLimiterTest.java).
 
 ## Where it is used in production
 
